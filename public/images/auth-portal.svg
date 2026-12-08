@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" fill="none">
+  <rect width="460" height="360" rx="18" fill="#FCFCF7"/>
+  <circle cx="370" cy="80" r="90" fill="#ECDCAB" opacity="0.55"/>
+  <circle cx="90" cy="290" r="80" fill="#DFC57B" opacity="0.45"/>
+
+  <!-- Central Civic Map Card -->
+  <rect x="70" y="65" width="320" height="215" rx="16" fill="#FFFFFF" stroke="#DFC57B" stroke-width="2.5"/>
+  <rect x="92" y="88" width="276" height="122" rx="10" fill="#F7F2E3" stroke="#ECDCAB" stroke-width="1.5"/>
+  <path d="M92 145 Q190 120 260 155 T368 130" stroke="#BF932A" stroke-width="4" fill="none"/>
+  <path d="M165 88 L195 210" stroke="#DFC57B" stroke-width="4"/>
+
+  <!-- Map Pin -->
+  <circle cx="232" cy="138" r="16" fill="#9E6200"/>
+  <circle cx="232" cy="138" r="6" fill="#FCFCF7"/>
+
+  <!-- Four Role Avatars Connected -->
+  <circle cx="118" cy="246" r="20" fill="#ECDCAB" stroke="#9E6200" stroke-width="2"/>
+  <circle cx="118" cy="240" r="6" fill="#9E6200"/>
+  <path d="M107 256 C107 249 129 249 129 256" fill="#9E6200"/>
+
+  <circle cx="192" cy="246" r="20" fill="#DFC57B" stroke="#9E6200" stroke-width="2"/>
+  <circle cx="192" cy="240" r="6" fill="#2B2010"/>
+  <path d="M181 256 C181 249 203 249 203 256" fill="#2B2010"/>
+
+  <circle cx="268" cy="246" r="20" fill="#BF932A" stroke="#9E6200" stroke-width="2"/>
+  <circle cx="268" cy="240" r="6" fill="#FCFCF7"/>
+  <path d="M257 256 C257 249 279 249 279 256" fill="#FCFCF7"/>
+
+  <circle cx="342" cy="246" r="20" fill="#9E6200" stroke="#2B2010" stroke-width="2"/>
+  <circle cx="342" cy="240" r="6" fill="#FCFCF7"/>
+  <path d="M331 256 C331 249 353 249 353 256" fill="#FCFCF7"/>
+
+  <!-- Connection Arcs -->
+  <path d="M138 246 L172 246 M212 246 L248 246 M288 246 L322 246" stroke="#9E6200" stroke-width="2.5" stroke-dasharray="4 4"/>
+</svg>

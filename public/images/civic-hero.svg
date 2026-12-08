@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCFCF7"/>
+      <stop offset="60%" stop-color="#ECDCAB"/>
+      <stop offset="100%" stop-color="#DFC57B"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="480" y1="40" x2="480" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCFCF7"/>
+      <stop offset="100%" stop-color="#BF932A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="20" fill="url(#sky)"/>
+  <!-- Warm Sun & Soft Hills -->
+  <circle cx="490" cy="105" r="56" fill="url(#sun)" opacity="0.85"/>
+  <path d="M0 305 Q160 250 340 290 T640 275 L640 420 L0 420 Z" fill="#DFC57B" opacity="0.55"/>
+  <path d="M0 335 Q210 295 420 330 T640 320 L640 420 L0 420 Z" fill="#BF932A" opacity="0.45"/>
+
+  <!-- Civic Hall & Buildings -->
+  <rect x="78" y="160" width="110" height="170" rx="8" fill="#FCFCF7" stroke="#9E6200" stroke-width="2.5"/>
+  <rect x="96" y="182" width="22" height="28" rx="3" fill="#ECDCAB"/>
+  <rect x="130" y="182" width="22" height="28" rx="3" fill="#ECDCAB"/>
+  <rect x="96" y="224" width="22" height="28" rx="3" fill="#ECDCAB"/>
+  <rect x="130" y="224" width="22" height="28" rx="3" fill="#ECDCAB"/>
+
+  <!-- Central Civic Dome Building -->
+  <path d="M235 160 C235 110 355 110 355 160 Z" fill="#BF932A" stroke="#9E6200" stroke-width="2.5"/>
+  <rect x="291" y="92" width="8" height="26" rx="4" fill="#9E6200"/>
+  <rect x="215" y="160" width="160" height="170" rx="8" fill="#FCFCF7" stroke="#9E6200" stroke-width="2.5"/>
+  <!-- Columns -->
+  <rect x="234" y="184" width="14" height="110" rx="3" fill="#ECDCAB"/>
+  <rect x="266" y="184" width="14" height="110" rx="3" fill="#ECDCAB"/>
+  <rect x="310" y="184" width="14" height="110" rx="3" fill="#ECDCAB"/>
+  <rect x="342" y="184" width="14" height="110" rx="3" fill="#ECDCAB"/>
+  <rect x="276" y="268" width="38" height="62" rx="19" fill="#9E6200"/>
+
+  <!-- Right Modern Building -->
+  <rect x="412" y="192" width="136" height="138" rx="8" fill="#FCFCF7" stroke="#9E6200" stroke-width="2.5"/>
+  <rect x="432" y="214" width="96" height="16" rx="4" fill="#DFC57B"/>
+  <rect x="432" y="244" width="96" height="16" rx="4" fill="#ECDCAB"/>
+  <rect x="432" y="274" width="54" height="16" rx="4" fill="#ECDCAB"/>
+
+  <!-- Promenade Walkway & Glowing Streetlamps -->
+  <rect y="330" width="640" height="90" fill="#2B2010"/>
+  <path d="M0 356 L640 356" stroke="#BF932A" stroke-width="3" stroke-dasharray="16 12"/>
+
+  <!-- Lamp 1 -->
+  <rect x="198" y="220" width="5" height="110" fill="#9E6200"/>
+  <circle cx="200" cy="216" r="14" fill="#ECDCAB" opacity="0.5"/>
+  <circle cx="200" cy="216" r="7" fill="#FCFCF7"/>
+
+  <!-- Lamp 2 -->
+  <rect x="394" y="220" width="5" height="110" fill="#9E6200"/>
+  <circle cx="396" cy="216" r="14" fill="#ECDCAB" opacity="0.5"/>
+  <circle cx="396" cy="216" r="7" fill="#FCFCF7"/>
+
+  <!-- Trees -->
+  <circle cx="48" cy="292" r="28" fill="#BF932A"/>
+  <rect x="45" y="305" width="6" height="25" fill="#9E6200"/>
+  <circle cx="585" cy="290" r="30" fill="#BF932A"/>
+  <rect x="582" y="305" width="6" height="25" fill="#9E6200"/>
+
+  <!-- Citizens Walking -->
+  <circle cx="152" cy="306" r="8" fill="#9E6200"/>
+  <rect x="145" y="316" width="14" height="22" rx="6" fill="#BF932A"/>
+  <circle cx="480" cy="306" r="8" fill="#2B2010"/>
+  <rect x="473" y="316" width="14" height="22" rx="6" fill="#9E6200"/>
+</svg>

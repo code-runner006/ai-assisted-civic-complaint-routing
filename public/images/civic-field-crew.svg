@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <rect width="480" height="300" rx="16" fill="#F7F2E3"/>
+  <rect y="198" width="480" height="102" fill="#2B2010"/>
+  <rect x="28" y="184" width="424" height="18" rx="4" fill="#DFC57B"/>
+  <!-- Crosswalk Stripes -->
+  <rect x="65" y="218" width="48" height="14" rx="3" fill="#FCFCF7" opacity="0.9"/>
+  <rect x="135" y="218" width="48" height="14" rx="3" fill="#FCFCF7" opacity="0.9"/>
+  <rect x="205" y="218" width="48" height="14" rx="3" fill="#FCFCF7" opacity="0.9"/>
+  <rect x="275" y="218" width="48" height="14" rx="3" fill="#FCFCF7" opacity="0.9"/>
+  <rect x="345" y="218" width="48" height="14" rx="3" fill="#FCFCF7" opacity="0.9"/>
+
+  <!-- Glowing Streetlight -->
+  <rect x="92" y="52" width="9" height="136" rx="4" fill="#9E6200"/>
+  <path d="M96 58 L150 58" stroke="#9E6200" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="150" cy="70" r="22" fill="#ECDCAB" opacity="0.55"/>
+  <circle cx="150" cy="70" r="10" fill="#FCFCF7"/>
+
+  <!-- Safety Cone -->
+  <polygon points="395,198 410,152 425,198" fill="#BF932A"/>
+  <rect x="401" y="172" width="18" height="6" fill="#FCFCF7"/>
+
+  <!-- Engineer with Clipboard & Helmet -->
+  <circle cx="255" cy="112" r="14" fill="#DFC57B" stroke="#9E6200" stroke-width="2"/>
+  <path d="M238 110 C238 96 272 96 272 110 Z" fill="#BF932A"/>
+  <rect x="239" y="128" width="32" height="58" rx="10" fill="#9E6200"/>
+  <rect x="274" y="138" width="18" height="24" rx="3" fill="#FCFCF7" stroke="#2B2010" stroke-width="2"/>
+
+  <!-- Second Technician -->
+  <circle cx="322" cy="118" r="13" fill="#ECDCAB" stroke="#9E6200" stroke-width="2"/>
+  <path d="M306 116 C306 103 338 103 338 116 Z" fill="#9E6200"/>
+  <rect x="307" y="133" width="30" height="53" rx="10" fill="#BF932A"/>
+</svg>
